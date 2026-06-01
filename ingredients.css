@@ -1,0 +1,140 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.bun-top {
+  height: 70px;
+  width: 60%;
+  background: #e5c85a;
+  border-radius: 100px 100px 20px 20px;
+  border-bottom: solid 10px rgba(0, 0, 0, 0.5);
+}
+
+.cheese {
+  height: 15px;
+  width: 65%;
+  background: #52c350;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+}
+
+.tomato {
+  height: 25px;
+  width: 50%;
+  background-color: #dd10c2;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+}
+
+.meatball {
+  height: 60px;
+  width: 70px;
+  background: #fff449;
+  border-radius: 50px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.patty {
+  height: 35px;
+  width: 65%;
+  background: #0b0ead;
+  border-radius: 15px;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.6);
+}
+
+.pickle {
+  height: 50px;
+  width: 50%;
+  background: #3ac67d;
+  border-radius: 0 0 100px 100px;
+  border-bottom: solid 10px #2d9961;
+}
+
+.onion {
+  width: 40%;
+  background-color: #6e0f8a;
+  border-top: dotted 20px rgba(254, 0, 0, 0.35);
+}
+
+.bun-bottom {
+  height: 35px;
+  width: 60%;
+  background: #e5c85a;
+  border-radius: 20px 20px 40px 40px;
+  border-top: solid 8px rgba(0, 0, 0, 0.5);
+}
+
+.plate {
+  height: 25px;
+  width: 100%;
+  background: #656565;
+  border-radius: 20px 20px 200px 200px;
+}
+
+.bun-top2 {
+  height: 70px;
+  width: 60%;
+  background: #f8d551;
+  border-radius: 100px 100px 20px 20px;
+  border-bottom: solid 10px rgba(0, 0, 0, 0.2);
+}
+
+.cheese2 {
+  height: 15px;
+  width: 65%;
+  background: #ffeb2f;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+}
+
+.tomato2 {
+  height: 25px;
+  width: 50%;
+  background-color: #dd1010;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+}
+
+.grilledchickenpatty2 {
+  height: 35px;
+  width: 65%;
+  background-color: #e2d899;
+  border-top: dotted 20px rgb(53, 18, 2);
+  border-radius: 20px;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.6);
+}
+
+.pickle2 {
+  height: 30px;
+  width: 50%;
+  background: #90e144;
+  border-radius: 0 0 100px 100px;
+  border-bottom: solid 10px #1d8750;
+}
+
+.onion2 {
+  width: 40%;
+  background-color: #c03ae7;
+  border-top: dotted 20px rgba(115, 2, 153, 0.35);
+}
+
+.bun-bottom2 {
+  height: 35px;
+  width: 60%;
+  background: #f8d551;
+  border-radius: 20px 20px 40px 40px;
+  border-top: solid 8px rgba(0, 0, 0, 0.2);
+}
+
+.plate2 {
+  height: 25px;
+  width: 100%;
+  background: #656565;
+  border-radius: 20px 20px 200px 200px;
+}
+
+.avocado {
+  height: 35px;
+  width: 60px;
+  background: #b3ff87;
+  border-radius: 50px;
+  border-bottom: solid 10px #1d8750;
+  display: inline-block;
+  vertical-align: top;
+}
